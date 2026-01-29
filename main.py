@@ -3,14 +3,14 @@ from constants import *
 from logger import log_state
 
 def main():
+    print("Running...")
 
-    # TUI Checks
-    print("Starting Asteroids...")
-    print(f"Screen width: {SCREEN_WIDTH} \nScreen height: {SCREEN_HEIGHT}")
-
-    # Pygame reqs
+    # reqs
     pygame.init()
     screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
+    pygame.time.Clock()
+    dt = 0
+
 
     # main loop
     while True:
