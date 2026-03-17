@@ -1,4 +1,5 @@
 import pygame
+import time
 from constants import SCREEN_HEIGHT, SCREEN_WIDTH
 from logger import log_state
 from player import Player
@@ -7,6 +8,7 @@ from asteroidfield import AsteroidField
 
 
 def main():
+    time.sleep(2)
     pygame.init()
     screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
     clock = pygame.time.Clock()
