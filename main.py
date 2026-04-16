@@ -30,6 +30,7 @@ def main():
 
     dt = 0
 
+    # main loop
     while True:
         log_state()
 
@@ -39,6 +40,7 @@ def main():
 
         updatable.update(dt)
 
+        # game loop
         for asteroid in asteroids:
             if asteroid.collides_with(player):
                 log_event("player_hit")
